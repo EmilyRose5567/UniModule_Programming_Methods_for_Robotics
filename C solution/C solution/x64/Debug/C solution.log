@@ -1,0 +1,4 @@
+﻿  functions.cpp
+C:\Users\emily.rose\OneDrive - Cranfield University\Documents\Modules\4_Programming for Robotics\repos\C solution\functions.cpp(39,14): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  LINK : C:\Users\emily.rose\OneDrive - Cranfield University\Documents\Modules\4_Programming for Robotics\repos\C solution\x64\Debug\C solution.exe not found or not built by the last incremental link; performing full link
+  C solution.vcxproj -> C:\Users\emily.rose\OneDrive - Cranfield University\Documents\Modules\4_Programming for Robotics\repos\C solution\x64\Debug\C solution.exe
